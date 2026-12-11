@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-28)
+## Unreleased (2026-12-11)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`216d146`](https://github.com/stdlib-js/stdlib/commit/216d1464dc0c1998a53c88b13b34d6fb77aaab80) - **refactor:** use `constants/float64/nan` in `stats/base/dists/pareto-type1/mean` [(#17340)](https://github.com/stdlib-js/stdlib/pull/17340) _(by Razeen Shaheed)_
 -   [`c273fb7`](https://github.com/stdlib-js/stdlib/commit/c273fb7f47745c415045678434c2baa37bb11685) - **test:** migrate `stats/base/dists/pareto-type1/mean` to ULP-based assertions [(#14763)](https://github.com/stdlib-js/stdlib/pull/14763) _(by Athan Reines)_
 -   [`2671115`](https://github.com/stdlib-js/stdlib/commit/2671115d6032e59f3ada1b661085d8999f31a88c) - **refactor:** add explicit `isnan` guards [(#13343)](https://github.com/stdlib-js/stdlib/pull/13343) _(by Philipp Burckhardt)_
 -   [`2b13bb1`](https://github.com/stdlib-js/stdlib/commit/2b13bb1a58ff9778770ef55dadc2b4b1ed675de0) - **refactor:** rename internal variable [(#13089)](https://github.com/stdlib-js/stdlib/pull/13089) _(by Philipp Burckhardt)_
@@ -29,10 +30,11 @@
 
 ### Contributors
 
-A total of 4 people contributed to this release. Thank you to the following contributors:
+A total of 5 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Philipp Burckhardt
+-   Razeen Shaheed
 -   Siddhartha Mondal
 -   Vishal Gaikwad
 
